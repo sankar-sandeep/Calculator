@@ -91,9 +91,9 @@ body::after{
 
 .calculator h2{
     text-align:center;
-    color:white;
+    color:rgb(253, 252, 255);
     margin-bottom:20px;
-    font-size:36px;
+    font-size:45px;
 }
 
 /* =========================
